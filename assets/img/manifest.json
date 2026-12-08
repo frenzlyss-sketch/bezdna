@@ -1,0 +1,192 @@
+{
+  "trieste": {
+    "file": "assets/img/trieste.jpg",
+    "bytes": 326373,
+    "w": 1600,
+    "h": 1288,
+    "title": "File:Bathyscaphe Trieste.jpg",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File%3ABathyscaphe_Trieste.jpg"
+  },
+  "hms-challenger": {
+    "file": "assets/img/hms-challenger.jpg",
+    "bytes": 1351563,
+    "w": 1600,
+    "h": 1097,
+    "title": "File:HMS Challenger (1858).jpg",
+    "artist": "Unidentified engraver",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File%3AHMS_Challenger_(1858).jpg"
+  },
+  "alvin": {
+    "file": "assets/img/alvin.jpg",
+    "bytes": 144396,
+    "w": 1600,
+    "h": 2059,
+    "title": "File:ALVIN submersible.jpg",
+    "artist": "The original uploader was Jholman at English Wikipedia. Later versions were uploaded by Aarchiba at en.wikipedia.",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File%3AALVIN_submersible.jpg"
+  },
+  "chlamydoselachus": {
+    "file": "assets/img/chlamydoselachus.jpg",
+    "bytes": 394521,
+    "w": 1600,
+    "h": 1215,
+    "title": "File:Chlamydoselachus anguineus NOOA.jpg",
+    "artist": "NOAA",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File%3AChlamydoselachus_anguineus_NOOA.jpg"
+  },
+  "melanocetus": {
+    "file": "assets/img/melanocetus.jpg",
+    "bytes": 291331,
+    "w": 1600,
+    "h": 963,
+    "title": "File:Melanocetus johnsonii by NOAA.jpg",
+    "artist": "Personnel of NOAA Ship DELAWARE II",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File%3AMelanocetus_johnsonii_by_NOAA.jpg"
+  },
+  "lophius": {
+    "file": "assets/img/lophius.jpg",
+    "bytes": 166272,
+    "w": 1600,
+    "h": 1067,
+    "title": "File:Lophius piscatorius MHNT.jpg",
+    "artist": "Didier Descouens",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "argyropelecus": {
+    "file": "assets/img/argyropelecus.jpg",
+    "bytes": 472877,
+    "w": 1600,
+    "h": 1194,
+    "title": "File:Argyropelecus gigas.jpg",
+    "artist": "NOAA's Fisheries Collection",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File%3AArgyropelecus_gigas.jpg"
+  },
+  "deepsea-challenger": {
+    "file": "assets/img/deepsea-challenger.jpg",
+    "bytes": 463050,
+    "w": 1600,
+    "h": 1200,
+    "title": "File:Deepsea Challenger Pilot Sphere Hatch.JPG",
+    "artist": "Z22",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "grimpoteuthis": {
+    "file": "assets/img/grimpoteuthis.jpg",
+    "bytes": 754076,
+    "w": 1600,
+    "h": 1354,
+    "title": "File:Dumbo-hires (cropped).jpg",
+    "artist": "NOAA Okeanos Explorer",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File%3ADumbo-hires_(cropped).jpg"
+  },
+  "pseudoliparis": {
+    "file": "assets/img/pseudoliparis.png",
+    "bytes": 649894,
+    "w": 1600,
+    "h": 2126,
+    "title": "File:Pseudoliparis swirei.png",
+    "artist": "Gerringer M. E., Linley T. D., Jamieson A. J., Goetze E., Drazen J. C.",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "bathysphere-rig": {
+    "file": "assets/img/bathysphere-rig.jpg",
+    "bytes": 552412,
+    "w": 1600,
+    "h": 1231,
+    "title": "File:ETH-BIB-Bathysphere rigged for a contour drive-Dia 247-F-00745.tif",
+    "artist": "Leo Wehrli",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "bathysphere": {
+    "file": "assets/img/bathysphere.jpg",
+    "bytes": 1315956,
+    "w": 1600,
+    "h": 1918,
+    "title": "File:ETH-BIB-Beebe's Bathysphäre-Dia 247-F-00746.tif",
+    "artist": "Leo Wehrli",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "kaiko": {
+    "file": "assets/img/kaiko.jpg",
+    "bytes": 741319,
+    "w": 1600,
+    "h": 1200,
+    "title": "File:ROV Kaiko Mk-IV P5123684.jpg",
+    "artist": "Kestrel",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "limiting-factor": {
+    "file": "assets/img/limiting-factor.jpg",
+    "bytes": 291614,
+    "w": 1600,
+    "h": 899,
+    "title": "File:Limiting Factor to be prepared for a dive into the Atlantic Ocean.jpg",
+    "artist": "Richard Varcoe on behalf of Caladan Oceanic",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "vampyroteuthis": {
+    "file": "assets/img/vampyroteuthis.jpg",
+    "bytes": 293364,
+    "w": 1600,
+    "h": 1066,
+    "title": "File:Pu - Vampyroteuthis infernalis - 2.jpg",
+    "artist": "Emőke Dénes",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "architeuthis": {
+    "file": "assets/img/architeuthis.jpg",
+    "bytes": 1165103,
+    "w": 1600,
+    "h": 2400,
+    "title": "File:Architeuthis dux 68146399.jpg",
+    "artist": "Auckland War Memorial Museum",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "fendouzhe": {
+    "file": "assets/img/fendouzhe.jpg",
+    "bytes": 1326508,
+    "w": 1600,
+    "h": 2133,
+    "title": "File:The chinese submersible Fendouzhe aboard its mother ship Tan Suo Yi Hao.jpg",
+    "artist": "Kareen Schnabel",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "bathynomus": {
+    "file": "assets/img/bathynomus.jpg",
+    "bytes": 1111148,
+    "w": 1600,
+    "h": 900,
+    "title": "File:Bathynomus giganteus hi-res.jpg",
+    "artist": "NOAA",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File%3ABathynomus_giganteus_hi-res.jpg"
+  },
+  "macropinna": {
+    "file": "assets/img/macropinna.jpg",
+    "bytes": 355951,
+    "w": 1600,
+    "h": 1200,
+    "title": "File:Barreleye-fish GoK.jpg",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File%3ABarreleye-fish_GoK.jpg"
+  }
+}
