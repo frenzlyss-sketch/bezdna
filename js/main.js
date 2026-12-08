@@ -1,4 +1,4 @@
-/* БЕЗДНА — интерактив: меню и глубиномер. Только transform/opacity. */
+/* БЕЗДНА — интерактив: меню и глубиномер-рейл. Только transform/opacity. */
 (function () {
   'use strict';
 
@@ -30,18 +30,18 @@
   /* --- глубиномер на главной --- */
   var descent = document.querySelector('[data-descent]');
   if (descent) {
-    var gauge = descent.querySelector('[data-gauge]');
+    var rail = descent.querySelector('[data-gauge]');
     var readout = descent.querySelector('[data-gauge-m]');
     var zone = descent.querySelector('[data-gauge-zone]');
     var MAX = 10935;
 
     var zones = [
       [0, 'поверхность'],
-      [1, 'фотическая зона — ещё есть свет'],
-      [200, 'сумеречная зона — свет угасает'],
-      [1000, 'полночная зона — вечная ночь'],
-      [4000, 'абиссаль — равнины тьмы'],
-      [6000, 'хадаль — мир желобов'],
+      [1, 'фотическая зона'],
+      [200, 'сумеречная зона'],
+      [1000, 'полночная зона'],
+      [4000, 'абиссаль'],
+      [6000, 'хадаль'],
       [10600, 'дно Челленджер-депс']
     ];
 
@@ -59,20 +59,22 @@
     function update() {
       ticking = false;
       var rect = descent.getBoundingClientRect();
-      var total = descent.offsetHeight - window.innerHeight;
+      var vh = window.innerHeight || 1;
+      var inView = rect.top < vh * 0.6 && rect.bottom > vh * 0.4;
+      if (rail) rail.classList.toggle('is-live', inView);
+
+      var total = descent.offsetHeight - vh;
       var passed = Math.min(Math.max(-rect.top, 0), Math.max(total, 1));
       var p = passed / Math.max(total, 1);
       var meters = Math.round(p * MAX);
-      if (gauge) gauge.style.setProperty('--p', p.toFixed(4));
+      if (rail) rail.style.setProperty('--p', p.toFixed(4));
       if (readout) readout.textContent = fmt(meters);
       if (zone) zone.textContent = zoneFor(meters);
     }
 
     if (reduceMotion) {
-      /* без анимации: фиксируем дно сразу */
-      if (gauge) gauge.style.setProperty('--p', '1');
-      if (readout) readout.textContent = fmt(MAX);
-      if (zone) zone.textContent = zoneFor(MAX);
+      /* без анимации: рейл не показываем, текст в главах самодостаточен */
+      if (rail) rail.style.display = 'none';
       return;
     }
 

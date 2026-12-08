@@ -7,7 +7,7 @@
   <meta name="description" content="Как устроены глубоководные аппараты: давление 1 100 атмосфер, титановые и стальные сферы, конические иллюминаторы, синтаксическая пена и системы всплытия. Схемы и таблица.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap">
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../css/style.css">
 </head>
@@ -28,53 +28,55 @@
   </header>
   <main id="content">
 
-    <header class="page-head wrap">
+    <header class="page-head wrap" style="text-align:center;">
       <h1>Технология</h1>
-      <div class="page-head__meta"><span>три схемы</span><span>от давления до иллюминатора</span></div>
+      <div class="page-head__meta" style="justify-content:center;">
+        <span>три схемы</span><span>от давления до иллюминатора</span>
+      </div>
     </header>
     <section class="band" style="padding-top:0;">
-      <div class="wrap">
-        <p class="lede" style="font-size:clamp(19px,2vw,22px);line-height:1.5;max-width:56ch;">На дне Марианской впадины вода давит как легковой автомобиль, поставленный на каждый квадратный сантиметр. Всё, что спускается туда, — инженерия одного вопроса: как не быть раздавленным.</p>
+      <div class="wrap wrap--narrow" style="text-align:center;">
+        <p class="lede" style="font-size:clamp(20px,2.2vw,26px);font-weight:600;letter-spacing:-0.015em;line-height:1.4;">На дне Марианской впадины вода давит как легковой автомобиль, поставленный на каждый квадратный сантиметр. Всё, что спускается туда, — инженерия одного вопроса: как не быть раздавленным.</p>
       </div>
     </section>
 
     <section class="band" style="padding-top:0;">
-      <div class="wrap grid grid--fig">
+      <div class="wrap grid grid--64">
         <div class="prose">
           <h2>Каждые десять метров — ещё одна атмосфера</h2>
           <p>Давление растёт линейно: на поверхности 1 атмосфера, на 200 метрах — 21, на глубине Бездны Челленджера — около 1 100. Это не предельный случай «в маленькой точке»: давление действует со всех сторон на каждый миллиметр корпуса одновременно.</p>
           <p>Для человека внутри это почти неощутимо — воздух в его гондоле остаётся при одной атмосфере. Разница в 1 100 атмосфер работает на смятие конструкции: любой дефект формы, любая полость, любой пузырь в металле становится местом, куда вода входит первой.</p>
         </div>
         <aside>
-          <figure class="svg-fig">
+          <figure class="svg-card">
             <svg viewBox="0 0 680 440" role="img" aria-label="Схема: давление воды растёт с глубиной">
-    <line x1="120" y1="30" x2="120" y2="410" stroke="#10262B" stroke-width="1.5"/>
-    <line x1="104" y1="30" x2="120" y2="30" stroke="#3D5A5F" stroke-width="1"/>
+    <line x1="120" y1="30" x2="120" y2="410" stroke="#1D1D1F" stroke-width="1.5"/>
+    <line x1="104" y1="30" x2="120" y2="30" stroke="#86868B" stroke-width="1"/>
     <text class="schema-note" x="98" y="34" text-anchor="end">0</text>
-    <line x1="104" y1="99" x2="120" y2="99" stroke="#3D5A5F" stroke-width="1"/>
+    <line x1="104" y1="99" x2="120" y2="99" stroke="#86868B" stroke-width="1"/>
     <text class="schema-note" x="98" y="103" text-anchor="end">2 000</text>
-    <line x1="104" y1="168" x2="120" y2="168" stroke="#3D5A5F" stroke-width="1"/>
+    <line x1="104" y1="168" x2="120" y2="168" stroke="#86868B" stroke-width="1"/>
     <text class="schema-note" x="98" y="172" text-anchor="end">4 000</text>
-    <line x1="104" y1="237" x2="120" y2="237" stroke="#3D5A5F" stroke-width="1"/>
+    <line x1="104" y1="237" x2="120" y2="237" stroke="#86868B" stroke-width="1"/>
     <text class="schema-note" x="98" y="241" text-anchor="end">6 000</text>
-    <line x1="104" y1="306" x2="120" y2="306" stroke="#3D5A5F" stroke-width="1"/>
+    <line x1="104" y1="306" x2="120" y2="306" stroke="#86868B" stroke-width="1"/>
     <text class="schema-note" x="98" y="310" text-anchor="end">8 000</text>
-    <line x1="104" y1="375" x2="120" y2="375" stroke="#3D5A5F" stroke-width="1"/>
+    <line x1="104" y1="375" x2="120" y2="375" stroke="#86868B" stroke-width="1"/>
     <text class="schema-note" x="98" y="379" text-anchor="end">10 000</text>
-    <line x1="104" y1="410" x2="120" y2="410" stroke="#3D5A5F" stroke-width="1"/>
+    <line x1="104" y1="410" x2="120" y2="410" stroke="#86868B" stroke-width="1"/>
     <text class="schema-note" x="98" y="414" text-anchor="end">11 000 м</text>
-    <rect x="120" y="21" width="2" height="18" fill="rgba(16,38,43,.5)"/>
+    <rect x="120" y="21" width="2" height="18" rx="4" fill="rgba(0,0,0,.22)"/>
     <text class="schema-note" x="134" y="34">1 атм</text>
-    <rect x="120" y="28" width="9" height="18" fill="rgba(16,38,43,.5)"/>
+    <rect x="120" y="28" width="9" height="18" rx="4" fill="rgba(0,0,0,.22)"/>
     <text class="schema-note" x="141" y="41">21 атм</text>
-    <rect x="120" y="56" width="43" height="18" fill="rgba(16,38,43,.5)"/>
+    <rect x="120" y="56" width="43" height="18" rx="4" fill="rgba(0,0,0,.22)"/>
     <text class="schema-note" x="175" y="69">101 атм</text>
-    <rect x="120" y="159" width="171" height="18" fill="rgba(16,38,43,.5)"/>
+    <rect x="120" y="159" width="171" height="18" rx="4" fill="rgba(0,0,0,.22)"/>
     <text class="schema-note" x="303" y="172">401 атм</text>
-    <rect x="120" y="228" width="257" height="18" fill="rgba(16,38,43,.5)"/>
+    <rect x="120" y="228" width="257" height="18" rx="4" fill="rgba(0,0,0,.22)"/>
     <text class="schema-note" x="389" y="241">601 атм</text>
-    <rect x="120" y="398" width="470" height="18" fill="#0E6B5C"/>
-    <text class="schema-note" x="130" y="411" fill="#E3ECEA">~1 100 атм ≈ 1,1 тонны на 1 см²</text>
+    <rect x="120" y="398" width="470" height="18" rx="4" fill="#0B7A6E"/>
+    <text class="schema-note" x="130" y="411" fill="#F5F5F7">~1 100 атм ≈ 1,1 тонны на 1 см²</text>
     <text class="schema-note" x="120" y="432">давление воды — 1 атмосфера на каждые 10 метров глубины</text>
   </svg>
             <figcaption><b>Рис. 1.</b> Рост давления с глубиной. Сигнальным выделено дно Бездны Челленджера.</figcaption>
@@ -83,50 +85,50 @@
       </div>
     </section>
 
-    <section class="band band--deep">
+    <section class="band dark">
       <div class="wrap">
-        <div class="grid grid--fig">
+        <div class="grid grid--64">
           <div class="prose">
             <h2>Сфера: единственная форма, которую давление держит</h2>
             <p>Гондолу экипажа делают шаром, и не для красоты. Сфера — единственная замкнутая форма, под равномерным всесторонним сжатием испытывающая только сжатие: никаких изгибов и рычагов, которые мог бы расшатать один удачный удар воды.</p>
             <p>Материал — металл под литейный предел: «Триест» нёс сферу из крупповской стали толщиной 12,7 сантиметра; «Limiting Factor» — цельнолитой титан в 9 сантиметров; «Фэньдоучжэ» — титановый сплав Ti62A около 12 сантиметров. Толщина — не броня, а цена плавучести: каждый лишний килограмм сферы нужно компенсировать тоннами синтетической пены.</p>
           </div>
           <aside>
-            <figure class="svg-fig svg-fig--dark">
+            <figure class="svg-card">
               <svg viewBox="0 0 760 480" role="img" aria-label="Схема разреза батискафа типа Триест">
-    <line x1="20" y1="60" x2="660" y2="60" stroke="#7E9997" stroke-width="1" stroke-dasharray="6 5"/>
+    <line x1="20" y1="60" x2="740" y2="60" stroke="#86868B" stroke-width="1" stroke-dasharray="6 5"/>
     <text class="schema-note" x="24" y="50">поверхность</text>
 
-    <ellipse cx="340" cy="150" rx="210" ry="85" fill="none" stroke="#10262B" stroke-width="1.5"/>
-    <line x1="180" y1="150" x2="500" y2="150" stroke="rgba(16,38,43,.3)" stroke-width="1"/>
-    <line x1="200" y1="180" x2="480" y2="180" stroke="rgba(16,38,43,.3)" stroke-width="1"/>
-    <line x1="230" y1="115" x2="450" y2="115" stroke="rgba(16,38,43,.3)" stroke-width="1"/>
-    <rect x="322" y="52" width="36" height="16" fill="none" stroke="#10262B" stroke-width="1.5"/>
+    <ellipse cx="340" cy="150" rx="210" ry="85" fill="none" stroke="#1D1D1F" stroke-width="1.5"/>
+    <line x1="180" y1="150" x2="500" y2="150" stroke="rgba(0,0,0,.25)" stroke-width="1"/>
+    <line x1="200" y1="180" x2="480" y2="180" stroke="rgba(0,0,0,.25)" stroke-width="1"/>
+    <line x1="230" y1="115" x2="450" y2="115" stroke="rgba(0,0,0,.25)" stroke-width="1"/>
+    <rect x="322" y="52" width="36" height="16" rx="3" fill="none" stroke="#1D1D1F" stroke-width="1.5"/>
 
-    <line x1="352" y1="80" x2="500" y2="78" stroke="#0E6B5C" stroke-width="1"/>
+    <line x1="352" y1="80" x2="500" y2="78" stroke="#0B7A6E" stroke-width="1"/>
     <text class="schema-note" x="506" y="82">входной люк</text>
-    <line x1="300" y1="150" x2="120" y2="140" stroke="#0E6B5C" stroke-width="1"/>
+    <line x1="300" y1="150" x2="120" y2="140" stroke="#0B7A6E" stroke-width="1"/>
     <text class="schema-note" x="20" y="136" text-anchor="start">поплавок: ~100 м³ бензина —</text>
     <text class="schema-note" x="20" y="152" text-anchor="start">легче воды, почти не сжимается</text>
 
-    <circle cx="340" cy="340" r="62" fill="none" stroke="#10262B" stroke-width="1.5"/>
-    <circle cx="324" cy="346" r="7" fill="#10262B"/>
-    <circle cx="356" cy="346" r="7" fill="#10262B"/>
-    <line x1="402" y1="330" x2="520" y2="300" stroke="#0E6B5C" stroke-width="1"/>
+    <circle cx="340" cy="340" r="62" fill="none" stroke="#1D1D1F" stroke-width="1.5"/>
+    <circle cx="324" cy="346" r="7" fill="#1D1D1F"/>
+    <circle cx="356" cy="346" r="7" fill="#1D1D1F"/>
+    <line x1="402" y1="330" x2="520" y2="300" stroke="#0B7A6E" stroke-width="1"/>
     <text class="schema-note" x="526" y="298">стальная сфера: 2,16 м,</text>
     <text class="schema-note" x="526" y="314">стенка 12,7 см, экипаж — 2</text>
 
-    <rect x="318" y="404" width="44" height="26" fill="none" stroke="#10262B" stroke-width="1.5"/>
-    <line x1="318" y1="404" x2="362" y2="430" stroke="rgba(16,38,43,.3)" stroke-width="1"/>
-    <line x1="362" y1="404" x2="318" y2="430" stroke="rgba(16,38,43,.3)" stroke-width="1"/>
-    <line x1="362" y1="417" x2="520" y2="417" stroke="#0E6B5C" stroke-width="1"/>
+    <rect x="318" y="404" width="44" height="26" rx="3" fill="none" stroke="#1D1D1F" stroke-width="1.5"/>
+    <line x1="318" y1="404" x2="362" y2="430" stroke="rgba(0,0,0,.25)" stroke-width="1"/>
+    <line x1="362" y1="404" x2="318" y2="430" stroke="rgba(0,0,0,.25)" stroke-width="1"/>
+    <line x1="362" y1="417" x2="520" y2="417" stroke="#0B7A6E" stroke-width="1"/>
     <text class="schema-note" x="526" y="414">железная дробь — балласт</text>
     <text class="schema-note" x="526" y="430">на электромагните: отпустил —</text>
     <text class="schema-note" x="526" y="446">всплыл</text>
 
-    <line x1="648" y1="66" x2="648" y2="452" stroke="#7E9997" stroke-width="1"/>
-    <polygon points="648,460 643,448 653,448" fill="#7E9997"/>
-    <text class="schema-note" x="560" y="472" text-anchor="end">11 000 м</text>
+    <line x1="716" y1="66" x2="716" y2="452" stroke="#86868B" stroke-width="1"/>
+    <polygon points="716,460 711,448 721,448" fill="#86868B"/>
+    <text class="schema-note" x="628" y="472" text-anchor="end">11 000 м</text>
   </svg>
               <figcaption><b>Рис. 2.</b> Разрез батискафа типа «Триест»: поплавок с бензином, сфера экипажа, балласт на электромагните.</figcaption>
             </figure>
@@ -151,29 +153,29 @@
     </section>
 
     <section class="band">
-      <div class="wrap grid grid--57">
+      <div class="wrap grid grid--64">
         <aside>
-          <figure class="svg-fig">
+          <figure class="svg-card">
             <svg viewBox="0 0 680 360" role="img" aria-label="Схема конического иллюминатора под давлением">
-    <rect x="270" y="20" width="70" height="320" fill="#DFE6E4" stroke="#10262B" stroke-width="1.5"/>
-    <line x1="270" y1="60" x2="340" y2="60" stroke="rgba(16,38,43,.3)" stroke-width="1"/>
-    <line x1="270" y1="100" x2="340" y2="100" stroke="rgba(16,38,43,.3)" stroke-width="1"/>
-    <line x1="270" y1="260" x2="340" y2="260" stroke="rgba(16,38,43,.3)" stroke-width="1"/>
-    <line x1="270" y1="300" x2="340" y2="300" stroke="rgba(16,38,43,.3)" stroke-width="1"/>
+    <rect x="270" y="20" width="70" height="320" rx="6" fill="#F5F5F7" stroke="#1D1D1F" stroke-width="1.5"/>
+    <line x1="270" y1="60" x2="340" y2="60" stroke="rgba(0,0,0,.25)" stroke-width="1"/>
+    <line x1="270" y1="100" x2="340" y2="100" stroke="rgba(0,0,0,.25)" stroke-width="1"/>
+    <line x1="270" y1="260" x2="340" y2="260" stroke="rgba(0,0,0,.25)" stroke-width="1"/>
+    <line x1="270" y1="300" x2="340" y2="300" stroke="rgba(0,0,0,.25)" stroke-width="1"/>
 
-    <polygon points="340,120 340,240 270,170 270,190" fill="rgba(16,38,43,.18)" stroke="#10262B" stroke-width="1.5"/>
-    <line x1="255" y1="180" x2="180" y2="180" stroke="#0E6B5C" stroke-width="1"/>
+    <polygon points="340,120 340,240 270,170 270,190" fill="rgba(0,0,0,.12)" stroke="#1D1D1F" stroke-width="1.5"/>
+    <line x1="255" y1="180" x2="180" y2="180" stroke="#0B7A6E" stroke-width="1"/>
     <text class="schema-note" x="20" y="170" text-anchor="start">внутри сферы — 1 атм</text>
 
-    <line x1="610" y1="140" x2="368" y2="140" stroke="#10262B" stroke-width="1.5"/>
-    <polygon points="360,140 372,135 372,145" fill="#10262B"/>
-    <line x1="610" y1="180" x2="368" y2="180" stroke="#10262B" stroke-width="1.5"/>
-    <polygon points="360,180 372,175 372,185" fill="#10262B"/>
-    <line x1="610" y1="220" x2="368" y2="220" stroke="#10262B" stroke-width="1.5"/>
-    <polygon points="360,220 372,215 372,225" fill="#10262B"/>
+    <line x1="610" y1="140" x2="368" y2="140" stroke="#1D1D1F" stroke-width="1.5"/>
+    <polygon points="360,140 372,135 372,145" fill="#1D1D1F"/>
+    <line x1="610" y1="180" x2="368" y2="180" stroke="#1D1D1F" stroke-width="1.5"/>
+    <polygon points="360,180 372,175 372,185" fill="#1D1D1F"/>
+    <line x1="610" y1="220" x2="368" y2="220" stroke="#1D1D1F" stroke-width="1.5"/>
+    <polygon points="360,220 372,215 372,225" fill="#1D1D1F"/>
     <text class="schema-note" x="610" y="120" text-anchor="end">вода: ~1 100 атм</text>
 
-    <line x1="305" y1="150" x2="200" y2="300" stroke="#0E6B5C" stroke-width="1"/>
+    <line x1="305" y1="150" x2="200" y2="300" stroke="#0B7A6E" stroke-width="1"/>
     <text class="schema-note" x="20" y="316">кварцевое стекло в коническом седле:</text>
     <text class="schema-note" x="20" y="332">чем глубже, тем сильнее прижимается — утечка его уплотняет</text>
   </svg>
@@ -188,7 +190,7 @@
       </div>
     </section>
 
-    <section class="band band--mist2">
+    <section class="band band--soft">
       <div class="wrap grid grid--75">
         <div class="prose">
           <h2>Как всплыть, когда всё вокруг давит вниз</h2>
@@ -196,12 +198,12 @@
           <p>Плавучесть даёт материал, который не сжимается: у «Триеста» — поплавок с бензином, у современных — синтаксическая пена, миллионы стеклянных микросфер в эпоксидной матрице. Воздух для дыхания — из баллонов, углекислый газ собирает химический поглотитель; запас рассчитан на сутки и более. Манипуляторы, прожекторы и сонар — уже роскошь, но без них дно не изучить.</p>
         </div>
         <div>
-          <p class="note">Толщина стенки Deepsea Challenger в открытых описаниях даётся не всегда — в таблице стоит прочерк. Это честнее округлённой цифры.</p>
+          <p class="aside-note">Толщина стенки Deepsea Challenger в открытых описаниях даётся не всегда — в таблице стоит прочерк. Это честнее округлённой цифры.</p>
         </div>
       </div>
     </section>
 
-    <section class="band band--deep">
+    <section class="band dark">
       <div class="wrap grid grid--75">
         <div class="prose">
           <h2>Цена ошибки</h2>
@@ -209,7 +211,7 @@
           <p>Человеческие спуски пока без жертв — во многом потому, что каждый из них спроектирован с избыточным запасом и правом прекратить погружение в любой момент. «Триест» продолжил спуск с треснувшим иллюминатором; Кэмерон прервал работу на дне из-за гидравлики. Правило одно: бездна не второй раз даёт тот же шанс.</p>
         </div>
         <div>
-          <p class="note">Проверка на прочность идёт до предельного значения с запасом; глубину рабочего режима выбирают ниже расчётного разрушения. Сертификация аппарата на 11 000 метров — отдельная отрасль со своей историей аварий.</p>
+          <p class="aside-note">Проверка на прочность идёт до предельного значения с запасом; глубину рабочего режима выбирают ниже расчётного разрушения. Сертификация аппарата на 11 000 метров — отдельная отрасль со своей историей аварий.</p>
         </div>
       </div>
     </section>

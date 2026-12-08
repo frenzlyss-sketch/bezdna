@@ -7,7 +7,7 @@
   <meta name="description" content="Исторические экспедиции к дну Марианской впадины: «Челленджер» 1872, батисфера Биба, «Триест» 1960, Deepsea Challenger, Limiting Factor, «Фэньдоучжэ».">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap">
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../css/style.css">
 </head>
@@ -31,95 +31,79 @@
     <header class="page-head wrap">
       <h1>Экспедиции</h1>
       <div class="page-head__meta">
-        <span>шесть погружений с экипажем</span><span>1872—2020</span><span>от 923 до 10 928 метров</span>
+        <span>шесть погружений с экипажем</span><span class="num">1872—2020</span><span class="num">от 923 до 10 928 метров</span>
       </div>
     </header>
     <section class="band" style="padding-top:0;">
       <div class="wrap">
-        <p class="lede" style="font-size:clamp(19px,2vw,22px);line-height:1.5;max-width:56ch;margin-bottom:clamp(24px,4vw,48px);">Каждая из этих шести историй — про то, как люди входили в место, где вода давит как горный хребет и никогда не бывает света.</p>
-        
-      <article class="row-card">
-        <div>
-          <p class="row-card__year">1872–1876</p>
-          <h3><a href="challenger-1872.html">«Челленджер»</a></h3>
-          <p class="row-card__meta">Великобритания · корвет HMS Challenger · дно на 8 184 м (зондирование)</p>
-          <p class="row-card__body">Три с половиной года, почти 130 тысяч километров и четыре тысячи новых видов: экспедиция, которая открыла глубину как науку.</p>
+        <p class="lede" style="font-size:clamp(20px,2.2vw,26px);font-weight:600;letter-spacing:-0.015em;line-height:1.4;max-width:30em;margin-bottom:clamp(28px,5vw,56px);">Каждая из этих шести историй — про то, как люди входили в место, где вода давит как горный хребет и никогда не бывает света.</p>
+        <div class="cards">
+
+      <a class="card" href="challenger-1872.html">
+        <span class="card__photo"><img src="../assets/img/hms-challenger.jpg" width="1600" height="1097" alt="Парусный корвет с паровой машиной на открытой воде, гравюра XIX века" loading="lazy" decoding="async" ></span>
+        <span class="card__body">
+          <span class="card__year num">1872–1876</span>
+          <h3>«Челленджер»</h3>
+          <span class="card__meta">Великобритания · корвет HMS Challenger · дно на 8 184 м (зондирование)</span>
+          <p>Три с половиной года, почти 130 тысяч километров и четыре тысячи новых видов: экспедиция, которая открыла глубину как науку.</p>
+        </span>
+      </a>
+      <a class="card" href="bathysphere-1934.html">
+        <span class="card__photo"><img src="../assets/img/bathysphere.jpg" width="1600" height="1918" alt="Историческая фотография шарообразной стальной батисферы" loading="lazy" decoding="async" ></span>
+        <span class="card__body">
+          <span class="card__year num">1930–1934</span>
+          <h3>Батисфера</h3>
+          <span class="card__meta">США · стальная сфера на тросе · дно на 923 м</span>
+          <p>Шар на тросе у берегов Бермуд: первое место, откуда человек смотрел в живую бездну своими глазами.</p>
+        </span>
+      </a>
+      <a class="card" href="trieste-1960.html">
+        <span class="card__photo"><img src="../assets/img/trieste.jpg" width="1600" height="1288" alt="Батискаф Триест на поверхности воды рядом с судном сопровождения" loading="lazy" decoding="async" ></span>
+        <span class="card__body">
+          <span class="card__year num">23 января 1960</span>
+          <h3>«Триест»</h3>
+          <span class="card__meta">США / Швейцария / Италия · батискаф «Триест» · дно на ~10 916 м</span>
+          <p>Первый спуск на дно Бездны Челленджера: четыре часа падения, двадцать минут на дне и треск иллюминатора.</p>
+        </span>
+      </a>
+      <a class="card" href="deepsea-challenger-2012.html">
+        <span class="card__photo"><img src="../assets/img/deepsea-challenger.jpg" width="1600" height="1200" alt="Вертикальный длинный глубоководный аппарат на палубе судна" loading="lazy" decoding="async" ></span>
+        <span class="card__body">
+          <span class="card__year num">26 марта 2012</span>
+          <h3>Deepsea Challenger</h3>
+          <span class="card__meta">Австралия / США · DSV Deepsea Challenger · дно на ~10 908 м</span>
+          <p>Кинорежиссёр в вертикальной торпеде: первый одиночный спуск на дно Бездны Челленджера и три часа работы на дне.</p>
+        </span>
+      </a>
+      <a class="card" href="limiting-factor-2019.html">
+        <span class="card__photo"><img src="../assets/img/limiting-factor.jpg" width="1600" height="899" alt="Компактный глубоководный аппарат с двумя иллюминаторами на палубе" loading="lazy" decoding="async" ></span>
+        <span class="card__body">
+          <span class="card__year num">2018–2019</span>
+          <h3>Limiting Factor</h3>
+          <span class="card__meta">США / Великобритания / Багамы · DSV Limiting Factor (Triton 36000/2) · дно на 10 928 м</span>
+          <p>Аппарат, который за полтора года посетил самые глубокие точки всех пяти океанов, — и нашёл на дне пластиковый пакет.</p>
+        </span>
+      </a>
+      <a class="card" href="fendouzhe-2020.html">
+        <span class="card__photo"><img src="../assets/img/fendouzhe.jpg" width="1600" height="2133" alt="Белый глубоководный аппарат на борту судна-носителя Таньсо-1" loading="lazy" decoding="async" ></span>
+        <span class="card__body">
+          <span class="card__year num">23 ноября 2020</span>
+          <h3>«Фэньдоучжэ»</h3>
+          <span class="card__meta">Китай · DSV «Фэньдоучжэ» (Striver) · дно на 10 909 м</span>
+          <p>Китайская «Стремящаяся» с тройным экипажем: третий manned-спуск в Бездну Челленджера и первый — с тремя людьми.</p>
+        </span>
+      </a>
         </div>
-        <div class="row-card__photo">
-          <a href="challenger-1872.html"><img src="../assets/img/hms-challenger.jpg" width="1600" height="1097" alt="Парусный корвет с паровой машиной на открытой воде, гравюра XIX века" loading="lazy" decoding="async" ></a>
-          <p class="credit">Unidentified engraver · Public domain</p>
-        </div>
-      </article>
-      <article class="row-card row-card--flip">
-        <div>
-          <p class="row-card__year">1930–1934</p>
-          <h3><a href="bathysphere-1934.html">Батисфера</a></h3>
-          <p class="row-card__meta">США · стальная сфера на тросе · дно на 923 м</p>
-          <p class="row-card__body">Шар на тросе у берегов Бермуд: первое место, откуда человек смотрел в живую бездну своими глазами.</p>
-        </div>
-        <div class="row-card__photo">
-          <a href="bathysphere-1934.html"><img src="../assets/img/bathysphere.jpg" width="1600" height="1918" alt="Историческая фотография шарообразной стальной батисферы" loading="lazy" decoding="async" ></a>
-          <p class="credit">Leo Wehrli · CC BY-SA 4.0</p>
-        </div>
-      </article>
-      <article class="row-card">
-        <div>
-          <p class="row-card__year">23 января 1960</p>
-          <h3><a href="trieste-1960.html">«Триест»</a></h3>
-          <p class="row-card__meta">США / Швейцария / Италия · батискаф «Триест» · дно на ~10 916 м</p>
-          <p class="row-card__body">Первый спуск на дно Бездны Челленджера: четыре часа падения, двадцать минут на дне и треск иллюминатора.</p>
-        </div>
-        <div class="row-card__photo">
-          <a href="trieste-1960.html"><img src="../assets/img/trieste.jpg" width="1600" height="1288" alt="Батискаф Триест на поверхности воды рядом с судном сопровождения" loading="lazy" decoding="async" ></a>
-          <p class="credit">неизвестный автор · Public domain</p>
-        </div>
-      </article>
-      <article class="row-card row-card--flip">
-        <div>
-          <p class="row-card__year">26 марта 2012</p>
-          <h3><a href="deepsea-challenger-2012.html">Deepsea Challenger</a></h3>
-          <p class="row-card__meta">Австралия / США · DSV Deepsea Challenger · дно на ~10 908 м</p>
-          <p class="row-card__body">Кинорежиссёр в вертикальной торпеде: первый одиночный спуск на дно Бездны Челленджера и три часа работы на дне.</p>
-        </div>
-        <div class="row-card__photo">
-          <a href="deepsea-challenger-2012.html"><img src="../assets/img/deepsea-challenger.jpg" width="1600" height="1200" alt="Вертикальный длинный глубоководный аппарат на палубе судна" loading="lazy" decoding="async" ></a>
-          <p class="credit">Z22 · CC BY-SA 4.0</p>
-        </div>
-      </article>
-      <article class="row-card">
-        <div>
-          <p class="row-card__year">2018–2019</p>
-          <h3><a href="limiting-factor-2019.html">Limiting Factor</a></h3>
-          <p class="row-card__meta">США / Великобритания / Багамы · DSV Limiting Factor (Triton 36000/2) · дно на 10 928 м</p>
-          <p class="row-card__body">Аппарат, который за полтора года посетил самые глубокие точки всех пяти океанов, — и нашёл на дне пластиковый пакет.</p>
-        </div>
-        <div class="row-card__photo">
-          <a href="limiting-factor-2019.html"><img src="../assets/img/limiting-factor.jpg" width="1600" height="899" alt="Компактный глубоководный аппарат с двумя иллюминаторами на палубе" loading="lazy" decoding="async" ></a>
-          <p class="credit">Richard Varcoe on behalf of Caladan Oceanic · CC BY-SA 4.0</p>
-        </div>
-      </article>
-      <article class="row-card row-card--flip">
-        <div>
-          <p class="row-card__year">23 ноября 2020</p>
-          <h3><a href="fendouzhe-2020.html">«Фэньдоучжэ»</a></h3>
-          <p class="row-card__meta">Китай · DSV «Фэньдоучжэ» (Striver) · дно на 10 909 м</p>
-          <p class="row-card__body">Китайская «Стремящаяся» с тройным экипажем: третий manned-спуск в Бездну Челленджера и первый — с тремя людьми.</p>
-        </div>
-        <div class="row-card__photo">
-          <a href="fendouzhe-2020.html"><img src="../assets/img/fendouzhe.jpg" width="1600" height="2133" alt="Белый глубоководный аппарат на борту судна-носителя Таньсо-1" loading="lazy" decoding="async" ></a>
-          <p class="credit">Kareen Schnabel · CC BY 4.0</p>
-        </div>
-      </article>
       </div>
     </section>
-    <section class="band band--ink">
+    <section class="band band--softdark">
       <div class="wrap grid grid--75">
         <div class="prose">
           <h2>Без экипажа</h2>
           <p>Не все рекорды поставлены людьми. В 1995 году японский робот «Кайко» (JAMSTEC) первым из машин достиг дна Бездны Челленджера — 10 911 метров, — собрал образцы и погибнет восемь лет спустя, потеряв трос в шторм. В 2009 году американский гибридный аппарат «Нереус» (WHOI) повторил маршрут — 10 902 метра — и в 2014-м был уничтожен давлением на глубине около 9 900 метров в жёлобе Кермадек.</p>
         </div>
         <div>
-          <p class="note">Дно Бездны Челленджера побывали и машины, и люди. «Кайко» и «Нереус» напоминают: на одиннадцати километрах не выживает даже титан и сталь, если конструкция ошиблась.</p>
+          <p class="aside-note">Дно Бездны Челленджера побывали и машины, и люди. «Кайко» и «Нереус» напоминают: на одиннадцати километрах не выживает даже титан и сталь, если конструкция ошиблась.</p>
         </div>
       </div>
     </section>
