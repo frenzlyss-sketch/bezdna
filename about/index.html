@@ -7,7 +7,7 @@
   <meta name="description" content="О проекте «Бездна»: принципы, источники данных, лицензии изображений Wikimedia Commons и технические сведения.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Piazzolla:ital,opsz,wght@0,7..30,300..700;1,7..30,300..700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../css/style.css">
 </head>
@@ -29,27 +29,26 @@
   <main id="content">
 
     <header class="page-head wrap">
-      <p class="kicker">раздел 05</p>
       <h1>О проекте</h1>
       <div class="page-head__meta"><span>некоммерческий редакторский проект</span><span>без трекеров и рекламы</span></div>
     </header>
     <section class="band" style="padding-top:0;">
       <div class="wrap grid grid--75">
-        <div class="prose reveal">
+        <div class="prose">
           <p class="lede">«Бездна» — авторский атлас о глубинах океана: как туда спускались, что там живёт и что там выдерживает техника.</p>
           <p>Проект написан вручную: тексты — редакторские, схемы — нарисованные, фотографии — из открытых архивов Wikimedia Commons. Мы стараемся проверять каждую цифру по первоисточникам — отчётам экспедиций, публикациям NOAA, WHOI, MBARI, JAMSTEC и Caladan Oceanic. Где достоверных данных нет, текст говорит обобщённо и не выдаёт оценку за факт: например, толщина стенки сферы Deepsea Challenger в таблице технологии стоит прочерком.</p>
           <p>Если нашли неточность — это ошибка проекта, и её стоит исправить: правки приветствуются, репозиторий открыт.</p>
         </div>
-        <aside class="reveal">
+        <aside>
           <p class="note">Сайт — чистые HTML, CSS и немного ванильного JavaScript: без сборки, без аналитики, без cookies. Анимации отключаются настройкой prefers-reduced-motion.</p>
         </aside>
       </div>
     </section>
 
-    <section class="band band--paper2">
+    <section class="band band--mist2">
       <div class="wrap wrap--narrow">
-        <div class="sec-head reveal"><span class="sec-num">01</span><h2>Источники</h2><hr class="sec-rule"></div>
-        <ul class="prose reveal" style="padding-left:1.2em;">
+        <div class="sec-head"><h2>Источники</h2><hr class="sec-rule"></div>
+        <ul class="prose" style="padding-left:1.2em;">
           <li>NOAA Ocean Exploration — программы исследования глубоководных районов и архивы экспедиций (oceanexplorer.noaa.gov)</li>
           <li>Woods Hole Oceanographic Institution — «Алвин», «Нереус», Deepsea Challenger (whoi.edu)</li>
           <li>MBARI — съёмки живых глубоководных существ у Калифорнии (mbari.org)</li>
@@ -65,8 +64,8 @@
 
     <section class="band">
       <div class="wrap">
-        <div class="sec-head reveal"><span class="sec-num">02</span><h2>Изображения и лицензии</h2><hr class="sec-rule"></div>
-        <div class="reveal" style="overflow-x:auto;">
+        <div class="sec-head"><h2>Изображения и лицензии</h2><hr class="sec-rule"></div>
+        <div class="table-scroll">
           <table class="compare">
             <caption>Все фотографии загружены с Wikimedia Commons; подписи авторов — в описаниях к рисункам</caption>
             <thead>
@@ -117,12 +116,12 @@
       </div>
     </section>
 
-    <section class="band band--dark">
+    <section class="band band--deep">
       <div class="wrap wrap--narrow">
-        <div class="sec-head reveal"><span class="sec-num">03</span><h2>Технические сведения</h2><hr class="sec-rule"></div>
-        <div class="prose reveal">
-          <p>Шрифты: Piazzolla и IBM Plex Mono (Google Fonts, SIL Open Font License). Хостинг — GitHub Pages. Схемы нарисованы вручную в SVG; глубиномер на главной работает на прокрутке и отключается при prefers-reduced-motion. Страницы связаны View Transitions API с плавным fallback.</p>
-          <p><a class="btn btn--light" href="../index.html">На главную</a></p>
+        <div class="sec-head"><h2>Технические сведения</h2><hr class="sec-rule"></div>
+        <div class="prose">
+          <p>Шрифты: STIX Two Text и IBM Plex Mono (Google Fonts, SIL Open Font License). Хостинг — GitHub Pages. Схемы нарисованы вручную в SVG; глубиномер на главной работает на прокрутке и отключается при prefers-reduced-motion. Страницы связаны View Transitions API с плавным fallback.</p>
+          <p><a class="btn" href="../index.html">На главную</a></p>
         </div>
       </div>
     </section>

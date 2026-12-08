@@ -7,13 +7,13 @@
   <meta name="description" content="Атлас глубоководных исследований: экспедиции к дну Марианской впадины, обитатели бездны, технология батискафов и хронология открытий 1872—2020-х.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Piazzolla:ital,opsz,wght@0,7..30,300..700;1,7..30,300..700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body class="on-deep">
   <a class="skip-link" href="#content">К содержанию</a>
-  <header class="site-head">
+  <header class="site-head site-head--over">
     <div class="wrap site-head__in">
       <a class="brand" href="index.html">Бездна<em>атлас глубины</em></a>
       <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Меню</button>
@@ -32,134 +32,178 @@
       <div class="wrap">
         <div class="hero__top">
           <span>Атлас глубоководных исследований</span>
-          <span>Марианская впадина · Тихий океан</span>
+          <span>Марианская впадина, Тихий океан</span>
         </div>
-        <div class="hero__main">
-          <h1>Бездна</h1>
-          <p class="hero__lede">Одиннадцать километров воды, давление как у автомобиля на каждом квадратном сантиметре — и жизнь, которой не нужно солнце. Это атлас о том, как человек спустился туда и кого там встретил.</p>
-          <div class="hero__actions">
-            <a class="btn btn--light" href="#descent">Начать спуск</a>
-            <a class="btn btn--accent" href="expeditions/">Истории экспедиций</a>
+        <div class="hero__grid">
+          <div>
+            <h1>Бездна</h1>
+            <p class="hero__lede">Одиннадцать километров воды, давление как у автомобиля на каждом квадратном сантиметре — и жизнь, которой не нужно солнце. Это атлас о том, как человек спустился туда и кого там встретил.</p>
+            <div class="hero__actions">
+              <a class="btn btn--solid" href="#descent">Начать спуск</a>
+              <a class="btn" href="expeditions/">Истории экспедиций</a>
+            </div>
           </div>
-        </div>
-        <div class="hero__foot">
-          <span>Шкала глубины работает при прокрутке страницы</span>
-          <span>Изображения — Wikimedia Commons</span>
+          <div class="hero__stats">
+            <div><b>10 935 м</b>дно Бездны Челленджера</div>
+            <div><b>~1 100 атм</b>давление на дне</div>
+            <div><b>1–4 °C</b>круглый год, без сезонов</div>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="band descent band--deep" id="descent" data-descent>
-      <div class="wrap descent__grid">
-        <div class="descent-stops">
+    <section class="band descent" id="descent" data-descent>
+      <div class="wrap">
+        <div class="descent__head">
+          <h2>Спуск</h2>
+          <p>шкала слева считает метры, пока вы листаете; четыре остановки — четыре зоны жизни</p>
+        </div>
+        <div class="descent__grid">
+          <div class="descent-stops">
       <div class="stop">
-        <p class="stop__depth">200 м</p>
-        <h3>Свет кончается здесь</h3>
-        <p>Красный свет исчезает уже на десяти метрах, синий — ближе к двумстам. Ниже начинается сумеречная зона: фотофоры и большие глаза становятся нормой, а фотография превращается в съёмку теней.</p>
+        <div>
+          <p class="stop__depth">200 м</p>
+          <h3>Свет кончается здесь</h3>
+          <p>Красный свет исчезает уже на десяти метрах, синий — ближе к двумстам. Ниже начинается сумеречная зона: фотофоры и большие глаза становятся нормой, а фотография превращается в съёмку теней. Серебристые ножи-топорики, как этот аргиропелек, прячутся, гася собственный силуэт.</p>
+        </div>
+        <div class="stop__photo">
+          <a href="creatures/argyropelecus-gigas.html"><img src="assets/img/argyropelecus.jpg" width="1600" height="1194" alt="Серебристая сжатая с боков рыба, напоминающая лезвие топора" loading="lazy" decoding="async" ></a>
+          <p class="credit">Аргиропелек гигантский (Argyropelecus gigas), сумеречная зона. NOAA's Fisheries Collection, Public domain</p>
+        </div>
+      </div>
+      <div class="stop stop--flip">
+        <div>
+          <p class="stop__depth">1 000 м</p>
+          <h3>Последняя волна солнца</h3>
+          <p>Даже самые чувствительные приборы здесь не находят дневного света. Это полночная зона: вечная ночь, температура около 4 °C, и вся еда падает сверху — «морской снег» из остатков жизни светлых слоёв. Здесь охотится чёрный удильщик — с удочкой из живого света.</p>
+        </div>
+        <div class="stop__photo">
+          <a href="creatures/melanocetus-johnsonii.html"><img src="assets/img/melanocetus.jpg" width="1600" height="963" alt="Чёрная глубоководная рыба с огромной пастью и тонкими игловидными зубами" loading="lazy" decoding="async" ></a>
+          <p class="credit">Чёрный удильщик (Melanocetus johnsonii), полночная зона. Personnel of NOAA Ship DELAWARE II, Public domain</p>
+        </div>
       </div>
       <div class="stop">
-        <p class="stop__depth">1 000 м</p>
-        <h3>Последняя волна солнца</h3>
-        <p>Даже самые чувствительные приборы здесь не находят дневного света. Это полночная зона: вечная ночь, температура около 4 °C, и вся еда падает сверху — «морской снег» из остатков жизни светлых слоёв.</p>
+        <div>
+          <p class="stop__depth">4 000 м</p>
+          <h3>Абиссаль</h3>
+          <p>Огромные равнины, покрывающие больше половины поверхности Земли. Давление — около 400 атмосфер, жизнь редкая, медленная и очень разнообразная: голотурии, морские ежи, рыбы-липарисы, ксенофиофоры. Над равниной медленно плывёт осьминог дамбо, работая плавниками-«ушами».</p>
+        </div>
+        <div class="stop__photo">
+          <a href="creatures/grimpoteuthis.html"><img src="assets/img/grimpoteuthis.jpg" width="1600" height="1354" alt="Бледный розовый осьминог с плавниками, похожими на уши" loading="lazy" decoding="async" ></a>
+          <p class="credit">Осьминог дамбо (Grimpoteuthis), абиссаль. NOAA Okeanos Explorer, Public domain</p>
+        </div>
       </div>
-      <div class="stop">
-        <p class="stop__depth">4 000 м</p>
-        <h3>Абиссаль</h3>
-        <p>Огромные равнины, покрывающие больше половины поверхности Земли. Давление — около 400 атмосфер, жизнь редкая, медленная и очень разнообразная: голотурии, морские ежи, рыбы-липарисы, ксенофиофоры.</p>
-      </div>
-      <div class="stop">
-        <p class="stop__depth">6 000 м</p>
-        <h3>Хадаль</h3>
-        <p>Название дано в честь Аида. Желоба — узкие тектонические разломы, куда свет, тепло и еда приходят только сверху. Здесь живут амфиподы, голотурии и самые глубокие рыбы на планете.</p>
+      <div class="stop stop--flip">
+        <div>
+          <p class="stop__depth">6 000 м</p>
+          <h3>Хадаль</h3>
+          <p>Название дано в честь Аида. Желоба — узкие тектонические разломы, куда свет, тепло и еда приходят только сверху. Здесь живут амфиподы, голотурии и самые глубокие рыбы на планете — полупрозрачные липарисы, снятые на видео на 8 336 метрах.</p>
+        </div>
+        <div class="stop__photo">
+          <a href="creatures/pseudoliparis-swirei.html"><img src="assets/img/pseudoliparis.png" width="1600" height="2126" alt="Розовато-белая полупрозрачная рыбка головастикообразной формы" loading="lazy" decoding="async" ></a>
+          <p class="credit">Липарис Свайно (Pseudoliparis swirei), хадаль. Gerringer M. E., Linley T. D., Jamieson A. J., Goetze E., Drazen J. C., CC BY 3.0</p>
+        </div>
       </div>
       <div class="stop stop--final">
-        <p class="stop__depth">10935 м</p>
-        <h3>Дно Бездны Челленджера</h3>
-        <p>Глубочайшая точка Мирового океана: около 10 935 метров по измерению 2021 года (оценки варьируются от 10 902 до 10 994 м). Давление — как вес легкового автомобиля на каждый квадратный сантиметр. Люди побывали здесь впервые в 1960-м.</p>
-      </div>
+        <div>
+          <p class="stop__depth">10 935 м — дно</p>
+          <h3>Дно Бездны Челленджера</h3>
+          <p>Глубочайшая точка Мирового океана: около 10 935 метров по измерению 2021 года (оценки варьируются от 10 902 до 10 994 м). Давление — как вес легкового автомобиля на каждый квадратный сантиметр. Люди побывали здесь впервые в 1960-м — и с тех пор возвращаются всё чаще.</p>
         </div>
-        <aside class="gauge" data-gauge aria-hidden="false">
-          <p class="gauge__readout"><span data-gauge-m>0</span> м<small data-gauge-zone>поверхность</small></p>
-          <ol class="gauge__scale">
-            <li>0</li><li>2 000</li><li>4 000</li><li>6 000</li><li>8 000</li><li>10 935</li>
-          </ol>
-          <div class="gauge__track"><span class="gauge__marker"></span></div>
-        </aside>
+      </div>
+          </div>
+          <aside class="gauge" data-gauge aria-label="Глубиномер">
+            <p class="gauge__readout"><span data-gauge-m>0</span> м<small data-gauge-zone>поверхность</small></p>
+            <div class="gauge__track"><span class="gauge__probe"></span></div>
+            <ol class="gauge__scale">
+              <li>0</li><li>2 000</li><li>4 000</li><li>6 000</li><li>8 000</li><li>10 935</li>
+            </ol>
+          </aside>
+        </div>
       </div>
     </section>
 
     <section class="band">
-      <div class="wrap grid grid--75">
-        <div class="prose reveal">
-          <p class="kicker">о чём этот атлас</p>
+      <div class="wrap grid grid--73">
+        <div class="prose">
           <h2>Мир, который старше и страннее всех легенд о нём</h2>
           <p>Глубоководная зона — это не дно океана, а почти всё его пространство: свет останавливается на первых процентах толщи воды. За полтора столетия наука прошла путь от уверенности, что там жизни нет, до описания тысяч видов, живущих без солнца, при 1–4 °C и давлении в сотни атмосфер.</p>
           <p>«Бездна» собирает главные страницы этой истории: экспедиции и аппараты, существа и инженерные решения. Каждая цифра сверена с открытыми источниками; если достоверных данных нет, мы не придумываем их.</p>
         </div>
-        <div class="reveal">
+        <div>
           <p class="note">Читать лучше подряд: сначала хронология задаёт время, экспедиции — людей, существа — тех, ради кого всё это. Технология объясняет, как вообще выжить на одиннадцати километрах.</p>
         </div>
       </div>
     </section>
 
-    <section class="band band--paper2">
+    <section class="band band--mist2">
       <div class="wrap">
-        <div class="sec-head reveal"><span class="sec-num">разделы</span><h2>Выбрать направление</h2><hr class="sec-rule"></div>
+        <div class="sec-head"><h2>Четыре маршрута по атласу</h2><hr class="sec-rule"></div>
         <div class="tiles">
-      <a class="tile reveal" href="expeditions/">
-        <span class="tile__num">01</span>
-        <h3>Экспедиции</h3>
-        <p>От корвета «Челленджер» до титановых сфер наших дней: шесть историй о том, как люди опускались всё глубже.</p>
-        <span class="tile__go">6 отчётов →</span>
+      <a class="tile tile--w7" href="expeditions/">
+        <span class="tile__photo"><img src="assets/img/hms-challenger.jpg" width="1600" height="1097" alt="Историческое парусное судно экспедиции «Челленджер»" loading="lazy" decoding="async" ></span>
+        <span class="tile__body">
+          <h3>Экспедиции</h3>
+          <p>От корвета «Челленджер» до титановых сфер наших дней: шесть историй о том, как люди опускались всё глубже.</p>
+          <span class="tile__go">шесть отчётов, 1872—2020</span>
+        </span>
       </a>
-      <a class="tile reveal" href="creatures/">
-        <span class="tile__num">02</span>
-        <h3>Существа</h3>
-        <p>Десять обитателей тьмы — от удильщика до самой глубокой рыбы.</p>
-        <span class="tile__go">10 видов →</span>
+      <a class="tile tile--w5" href="creatures/">
+        <span class="tile__photo"><img src="assets/img/vampyroteuthis.jpg" width="1600" height="1066" alt="Тёмно-красный головоногий с перепонками между руками" loading="lazy" decoding="async" ></span>
+        <span class="tile__body">
+          <h3>Существа</h3>
+          <p>Десять обитателей тьмы — от удильщика до самой глубокой рыбы.</p>
+          <span class="tile__go">каталог, 10 видов</span>
+        </span>
       </a>
-      <a class="tile reveal" href="technology/">
-        <span class="tile__num">03</span>
-        <h3>Технология</h3>
-        <p>Как строить машину, которую не раздавит вес тысячи атмосфер.</p>
-        <span class="tile__go">3 схемы →</span>
+      <a class="tile tile--w5" href="technology/">
+        <span class="tile__photo"><img src="assets/img/kaiko.jpg" width="1600" height="1200" alt="Глубоководный роботизированный аппарат на палубе судна" loading="lazy" decoding="async" ></span>
+        <span class="tile__body">
+          <h3>Технология</h3>
+          <p>Как строить машину, которую не раздавит вес тысячи атмосфер.</p>
+          <span class="tile__go">три схемы и таблица сфер</span>
+        </span>
       </a>
-      <a class="tile reveal" href="timeline/">
-        <span class="tile__num">04</span>
-        <h3>Хронология</h3>
-        <p>Полтора столетия открытий — 1872–2020-е — в одной вертикальной линии времени.</p>
-        <span class="tile__go">14 дат →</span>
+      <a class="tile tile--w7" href="timeline/">
+        <span class="tile__photo"><img src="assets/img/bathysphere.jpg" width="1600" height="1918" alt="Стальная батисфера на тросе за бортом судна" loading="lazy" decoding="async" ></span>
+        <span class="tile__body">
+          <h3>Хронология</h3>
+          <p>Полтора столетия открытий — 1872—2020-е — в одной вертикальной линии времени.</p>
+          <span class="tile__go">четырнадцать дат</span>
+        </span>
       </a>
         </div>
       </div>
     </section>
 
-    <section class="band band--dark">
+    <section class="band band--ink">
       <div class="wrap grid grid--57">
-        <div class="reveal">
-          <p class="kicker">правила бездны</p>
+        <div>
+          <h2>Четыре правила бездны</h2>
           <ol class="prose" style="list-style:decimal;padding-left:1.2em;">
             <li><b>Тьма абсолютна.</b> Ниже тысячи метров солнечный свет не проникает никогда — весь свет здесь сделан животными сами́ми.</li>
             <li><b>Холод стабилен.</b> 1–4 °C в течение всего года: сезонов в бездне нет.</li>
             <li><b>Еда падает сверху.</b> Всё, чем живут глубины, когда-то жило на поверхности и утонуло.</li>
             <li><b>Время замедлено.</b> Годы вместо дней: медленный рост, поздняя зрелость, редкие встречи.</li>
           </ol>
-          <p style="margin-top:var(--s6);"><a class="btn btn--light" href="technology/">Как человек это выдерживает</a></p>
+          <p style="margin-top:var(--s6);"><a class="btn" href="technology/">Как человек это выдерживает</a></p>
         </div>
-        <div class="reveal">
+        <div>
           <p class="pull">Мы построили аппараты, которые проходят сквозь вес горного хребта на каждый квадратный сантиметр, — и увидели, что бездна полна жизни.</p>
         </div>
       </div>
     </section>
 
     <section class="band">
-      <div class="wrap">
-        <div class="sec-head reveal"><span class="sec-num">лента времени</span><h2>Три даты, с которых всё началось</h2><hr class="sec-rule"></div>
-        <div class="prose reveal">
-          <p><span class="mono" style="color:var(--signal)">1875</span> — корвет «Челленджер» измеряет 8 184 метра у Марианских островов: глубочайшая точка океана получает имя корабля.</p>
-          <p><span class="mono" style="color:var(--signal)">1934</span> — Биб и Бартон в стальной батисфере достигают 923 метров: человек впервые смотрит на глубоководную жизнь своими глазами.</p>
-          <p><span class="mono" style="color:var(--signal)">1960</span> — Пиккар и Уолш в «Триесте» касаются дна Бездны Челленджера: 10 916 метров, двадцать минут на месте.</p>
-          <p><a class="btn" href="timeline/">Вся хронология: 1872—2020-е →</a></p>
+      <div class="wrap grid grid--73">
+        <div>
+          <div class="sec-head"><h2>Три даты, с которых всё началось</h2><hr class="sec-rule"></div>
+          <div class="prose">
+            <p><span class="mono" style="color:var(--accent)">1875</span> — корвет «Челленджер» измеряет 8 184 метра у Марианских островов: глубочайшая точка океана получает имя корабля.</p>
+            <p><span class="mono" style="color:var(--accent)">1934</span> — Биб и Бартон в стальной батисфере достигают 923 метров: человек впервые смотрит на глубоководную жизнь своими глазами.</p>
+            <p><span class="mono" style="color:var(--accent)">1960</span> — Пиккар и Уолш в «Триесте» касаются дна Бездны Челленджера: 10 916 метров, двадцать минут на месте.</p>
+            <p style="margin-top:var(--s6);"><a class="btn btn--solid" href="timeline/">Вся хронология: 1872—2020-е</a></p>
+          </div>
         </div>
       </div>
     </section>
